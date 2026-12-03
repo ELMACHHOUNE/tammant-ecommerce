@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Discover Tammant, a collection of honey inspired by Moroccan nature."
+    />
+    <meta property="og:title" content="Tammant — Nature’s Golden Treasure" />
+    <meta property="og:description" content="Discover our honey collection." />
+    <title>Tammant — Nature’s Golden Treasure</title>
+    <link rel="icon" href="assets/logo.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main" data-t="skip"></a>
+    <div class="announcement" data-t="announcement"></div>
+    <header>
+      <nav class="wrap nav" aria-label="Navigation">
+        <a class="brand" href="index.html"
+          ><img
+            src="assets/logo.svg"
+            alt=""
+            width="42"
+            height="42"
+          />Tammant<span>.</span></a
+        ><button id="menu" class="icon mobile" aria-label="Menu">☰</button>
+        <div class="links" id="links">
+          <a href="index.html" data-t="home"></a
+          ><a href="shop.html" data-t="shop"></a
+          ><a href="index.html#categories" data-t="categories"></a
+          ><a href="about.html" data-t="about"></a
+          ><a href="contact.html" data-t="contact"></a>
+        </div>
+        <div class="tools">
+          <select id="language" aria-label="Language">
+            <option value="en">EN</option>
+            <option value="fr">FR</option>
+            <option value="ar">AR</option></select
+          ><button class="icon" id="searchOpen" aria-label="Search">⌕</button
+          ><button class="icon" id="wishOpen" aria-label="Wishlist">
+            ♡<small id="wishCount">0</small></button
+          ><button class="icon" id="cartOpen" aria-label="Cart">
+            ▱<small id="cartCount">0</small>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main id="main"></main>
+    <footer>
+      <div class="wrap footergrid">
+        <div>
+          <a class="brand" href="index.html"
+            ><img
+              src="assets/logo.svg"
+              alt=""
+              width="42"
+              height="42"
+            />Tammant<span>.</span></a
+          >
+          <p data-t="footerDesc"></p>
+        </div>
+        <div>
+          <h3 data-t="explore"></h3>
+          <a href="shop.html" data-t="shop"></a
+          ><a href="about.html" data-t="about"></a
+          ><a href="index.html#categories" data-t="categories"></a>
+        </div>
+        <div>
+          <h3 data-t="support"></h3>
+          <a href="index.html#faq" data-t="faq"></a
+          ><a href="contact.html" data-t="contact"></a
+          ><a href="checkout.html" data-t="checkout"></a>
+        </div>
+        <div>
+          <h3 data-t="contact"></h3>
+          <p data-t="morocco"></p>
+          <p data-t="demoContact"></p>
+        </div>
+      </div>
+      <div class="wrap copyright">
+        © <span id="year"></span> Tammant. <span data-t="rights"></span
+        ><button id="top" class="icon" aria-label="Back to top">↑</button>
+      </div>
+    </footer>
+    <dialog id="panel" aria-labelledby="panelTitle">
+      <div class="dialoghead">
+        <h2 id="panelTitle"></h2>
+        <button class="icon" id="closePanel" aria-label="Close">×</button>
+      </div>
+      <div id="panelBody"></div>
+    </dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
